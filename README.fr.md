@@ -29,6 +29,25 @@ PRISM-Flow illustre cette couche d’ingénierie avec une implémentation RNA-se
 
 ## Architecture
 
+```mermaid
+flowchart TD
+  A[Métadonnées échantillons / patients] --> B[Validation]
+  B --> C{Mode d'entrée}
+  C -->|Démo| D[Données synthétiques]
+  C -->|FASTQ| E[FastQC → Trim Galore → Salmon → tximport]
+  D --> F[Métriques QC]
+  E --> F
+  F --> G[Décision QC PASS / WARN / FAIL]
+  G --> H[DESeq2]
+  H --> I[Rapport Quarto]
+  B --> J[Événements de provenance]
+  F --> J
+  G --> J
+  H --> J
+  I --> J
+  J --> K[execution_trace.tsv]
+```
+
 Le flux suit les étapes suivantes : métadonnées d’échantillons et de patients → validation → choix du mode de données → génération synthétique ou FastQC / Trim Galore / Salmon / tximport → métriques QC → décision QC → DESeq2 → rapport Quarto. Les étapes produisent également des événements de provenance agrégés dans execution_trace.tsv.
 
 ## Démarrage rapide — mode démo
