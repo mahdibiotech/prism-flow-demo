@@ -1,3 +1,5 @@
+[🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md)
+
 # PRISM-Flow Demo
 [![CI](https://github.com/mahdibiotech/prism-flow-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/mahdibiotech/prism-flow-demo/actions/workflows/ci.yml)
 **A reproducible multi-omics-ready processing and provenance framework for translational bioinformatics.**
