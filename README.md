@@ -4,6 +4,10 @@
 [![CI](https://github.com/mahdibiotech/prism-flow-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/mahdibiotech/prism-flow-demo/actions/workflows/ci.yml)
 **A reproducible multi-omics-ready processing and provenance framework for translational bioinformatics.**
 
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![R](https://img.shields.io/badge/R-DESeq2-276DC3?logo=r&logoColor=white)](https://www.r-project.org/) [![Snakemake](https://img.shields.io/badge/Snakemake-8%2B-2E8B57)](https://snakemake.readthedocs.io/) [![Conda](https://img.shields.io/badge/Conda-environments-44A833?logo=anaconda&logoColor=white)](https://conda.io/) [![SLURM](https://img.shields.io/badge/HPC-SLURM-444444)](https://slurm.schedmd.com/) [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/mahdibiotech/prism-flow-demo/actions)
+
+**Project focus:** workflow engineering, QC gates, metadata contracts and provenance for bulk RNA-seq. Multi-omics extensions are architectural targets, not yet implemented pipelines.
+
 > **Independent portfolio project.** This repository is not an official Gustave Roussy or IHU PRISM software product and contains no patient data. It was built as a technical demonstrator for a Junior Bioinformatics Engineer application.
 
 ## Why this project exists
