@@ -4,6 +4,10 @@
 
 **Démonstrateur de workflow reproductible, prêt pour l’intégration multi-omique, destiné à la bioinformatique translationnelle.**
 
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![R](https://img.shields.io/badge/R-DESeq2-276DC3?logo=r&logoColor=white)](https://www.r-project.org/) [![Snakemake](https://img.shields.io/badge/Snakemake-8%2B-2E8B57)](https://snakemake.readthedocs.io/) [![Conda](https://img.shields.io/badge/Conda-environments-44A833?logo=anaconda&logoColor=white)](https://conda.io/) [![SLURM](https://img.shields.io/badge/HPC-SLURM-444444)](https://slurm.schedmd.com/) [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/mahdibiotech/prism-flow-demo/actions)
+
+**Positionnement :** ingénierie de workflow, portes QC, contrats de métadonnées et traçabilité pour le RNA-seq bulk. Les extensions multi-omiques restent des objectifs d’architecture, pas des pipelines déjà implémentés.
+
 > **Projet indépendant de portfolio.** Ce dépôt n’est pas un logiciel officiel de Gustave Roussy ou de l’IHU PRISM et ne contient aucune donnée patient. Il a été développé comme démonstrateur technique dans le cadre d’une candidature de bioinformaticien junior.
 
 ## Pourquoi ce projet ?
